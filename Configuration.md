@@ -33,7 +33,7 @@ Définissez le profil d’envoi. Par exemple, voici celui du site de test :
 
 ## Source de données
 
-Donnez les informations de connections à la base de données. Vous ne devriez changer que les username, password et databse :
+Donnez les informations de connections à la base de données. Vous ne devriez changer que les username, password et database :
 
     'Datasources' => [
         'default' => [
@@ -42,3 +42,14 @@ Donnez les informations de connections à la base de données. Vous ne devriez c
             'password' => 'mot de passe',
             'database' => 'nom de base de données',
             ...
+
+## /config/bootstrap.php
+
+On trouve dans ce fichier quelques ajustements pour le site.
+Dans les 200 premières lignes on trouve des paramètres CakePHP, bien documentés, que les experts pourront modifier à leur guise…
+Ensuite viennent des fonctions susceptibles d’être appelées à tous les niveaux du site.
+Viennent enfin quelques constantes PHP qui nous intéressent :
+* SITE_NAME : donnez le nom générique du site. Le nom bilingue n’est pas encore géré.
+* EMAIL_ADMIN : l’email de l’administrateur qui recevra toutes les notifications. Sera obsolète quand les emails seront cherchés dans la table des users.
+* HOME_LIMIT_ITEMS : nombre d’annonce sur la page d’accueil. Joue sur la pagination. Il est intéressant de diminuer ce chiffre si peu d’annonces sont publiées par jour, et de l’augmenter dans le cas contraire (afin d’éviter que des annonces récentes se trouvent trop vite en deuxième page).
+* HOME_TRUNCATE_TEXT : nombre de lettres au-delà duquel le texte d’annonce est tronqué. En augmentant cette limite, les hauteurs d’annonces vont fortement varier, dû aux longueurs des textes très variables.
