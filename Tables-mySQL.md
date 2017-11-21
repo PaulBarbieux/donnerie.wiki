@@ -95,3 +95,11 @@ Je n'ai pas trouvé de solution valable pour toutes les communes de Belgique. Al
 Pour les communes de Bruxelles, ce site semble valable : [www.ebru.be](http://www.ebru.be)
 Voici les [rues pour Jette](http://www.ebru.be/Streets/streets1090/bruxelles-1090-toutes-les-rues.html).
 J'ai alors construit un script SQL au départ du code HTML de la page...
+
+# Administrateur
+
+Des écrans d'administration sont disponibles aux utilisateurs élus en administrateur.
+
+Comme seul un adminsitrateur... peut élire d'autres administrateurs, il est conseillé de créer un premier utilisateur dans la table **users**, ayant comme rôle la valeur "admin".
+
+Créer cet enregistrement en mySql est le plus rapide...
