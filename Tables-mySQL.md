@@ -42,27 +42,27 @@ Voici les scripts pour créer sa base de données.
 
 ## categories
 
-`CREATE TABLE IF NOT EXISTS categories (`
-  `id int(11) NOT NULL AUTO_INCREMENT,`
-  `title_fr varchar(64) NOT NULL,`
-  `description_fr text,`
-  `title_nl varchar(64) DEFAULT NULL,`
-  `description_nl text,`
-  `created datetime DEFAULT NULL,`
-  `modified datetime DEFAULT NULL,`
-  `PRIMARY KEY (`id`)`
-`) ENGINE=MyISAM  DEFAULT CHARSET=utf8;`
+    CREATE TABLE IF NOT EXISTS categories (
+      id int(11) NOT NULL AUTO_INCREMENT,
+      title_fr varchar(64) NOT NULL,
+      description_fr text,
+      title_nl varchar(64) DEFAULT NULL,
+      description_nl text,
+      created datetime DEFAULT NULL,
+      modified datetime DEFAULT NULL,
+      PRIMARY KEY (`id`)
+    ) ENGINE=MyISAM  DEFAULT CHARSET=utf8;
 
 ## streets
 
-`CREATE TABLE IF NOT EXISTS streets (`
-  `id int(11) NOT NULL AUTO_INCREMENT,`
-  `name_fr varchar(256) NOT NULL,`
-  `name_nl varchar(256) DEFAULT NULL,`
-  `created datetime DEFAULT NULL,`
-  `modified datetime DEFAULT NULL,`
-  `PRIMARY KEY (`id`)`
-`) ENGINE=MyISAM  DEFAULT CHARSET=utf8;`
+    CREATE TABLE IF NOT EXISTS streets (
+      id int(11) NOT NULL AUTO_INCREMENT,
+      name_fr varchar(256) NOT NULL,
+      name_nl varchar(256) DEFAULT NULL,
+      created datetime DEFAULT NULL,
+      modified datetime DEFAULT NULL,
+      PRIMARY KEY (`id`)
+    ) ENGINE=MyISAM  DEFAULT CHARSET=utf8;
 
 # Données (dimensions)
 
