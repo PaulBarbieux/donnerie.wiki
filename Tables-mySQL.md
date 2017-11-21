@@ -84,3 +84,7 @@ INSERT INTO categories (id, title_fr, description_fr, title_nl, description_nl, 
 (9, 'Meubles & décors', 'Meubles, tapis, lampes, décorations...', '', '', '2017-07-25 21:27:51', '2017-07-25 21:27:51'),
 (11, 'Loisirs', 'Livres, BDs, CDs, DVDs...', '', '', '2017-07-27 20:16:04', '2017-08-08 09:35:35'),
 (14, 'Etudes & bureau', 'Matériel scolaire, cahiers, classeurs, bics, lattes, ...', '', '', '2017-08-08 09:42:48', '2017-08-08 09:42:48');
+
+## Rues
+
+La table **streets** doit contenir les rues du quartier ou de la commune. On peut avoir une centaine à quelques centaines de rues : il est conseillé d'écrire un script pour les injecter dans la table.
