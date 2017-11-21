@@ -46,7 +46,9 @@ Donnez les informations de connections à la base de données. Vous ne devriez c
 ## /config/bootstrap.php
 
 On trouve dans ce fichier quelques ajustements pour le site.
+
 Dans les 200 premières lignes on trouve des paramètres CakePHP, bien documentés, que les experts pourront modifier à leur guise…
+
 Ensuite viennent des fonctions susceptibles d’être appelées à tous les niveaux du site.
 Viennent enfin quelques constantes PHP qui nous intéressent :
 * SITE_NAME : donnez le nom générique du site. Le nom bilingue n’est pas encore géré.
