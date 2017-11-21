@@ -3,6 +3,8 @@
 Le site ne crée pas lui-même les tables qu'il utilise.
 Voici les scripts pour créer sa base de données.
 
+Tout ce qui est expliqué ici se fait dans l'écran d'administration de mySql (dans phpMyAdmin par exemple).
+
 ## users
 
     CREATE TABLE IF NOT EXISTS users (
