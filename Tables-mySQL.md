@@ -20,11 +20,11 @@ Voici les scripts pour créer sa base de données.
   `UNIQUE KEY alias (alias)`
 `) ENGINE=MyISAM  DEFAULT CHARSET=utf8;`
 
-#items
+## items
 
 `CREATE TABLE IF NOT EXISTS items (`
-  ``id` int(11) NOT NULL AUTO_INCREMENT,`
-  ``type` char(1) NOT NULL DEFAULT 'd',`
+  `id int(11) NOT NULL AUTO_INCREMENT,`
+  `type char(1) NOT NULL DEFAULT 'd',`
   `title varchar(64) NOT NULL,`
   `description text NOT NULL,`
   `state varchar(16) NOT NULL,`
@@ -40,10 +40,10 @@ Voici les scripts pour créer sa base de données.
   `KEY user_key (user_id)`
 `) ENGINE=MyISAM  DEFAULT CHARSET=utf8;`
 
-#categories
+## categories
 
 `CREATE TABLE IF NOT EXISTS categories (`
-  ``id` int(11) NOT NULL AUTO_INCREMENT,`
+  `id int(11) NOT NULL AUTO_INCREMENT,`
   `title_fr varchar(64) NOT NULL,`
   `description_fr text,`
   `title_nl varchar(64) DEFAULT NULL,`
@@ -51,12 +51,12 @@ Voici les scripts pour créer sa base de données.
   `created datetime DEFAULT NULL,`
   `modified datetime DEFAULT NULL,`
   `PRIMARY KEY (`id`)`
-`) ENGINE=MyISAM  DEFAULT CHARSET=utf8 ;`
+`) ENGINE=MyISAM  DEFAULT CHARSET=utf8;`
 
-#streets
+## streets
 
 `CREATE TABLE IF NOT EXISTS streets (`
-  ``id` int(11) NOT NULL AUTO_INCREMENT,`
+  `id int(11) NOT NULL AUTO_INCREMENT,`
   `name_fr varchar(256) NOT NULL,`
   `name_nl varchar(256) DEFAULT NULL,`
   `created datetime DEFAULT NULL,`
