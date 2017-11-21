@@ -1,4 +1,4 @@
-#Création des tables
+# Création des tables
 
 Le site ne crée pas lui-même les tables qu'il utilise.
 Voici les scripts pour créer sa base de données.
@@ -64,3 +64,23 @@ Voici les scripts pour créer sa base de données.
   `PRIMARY KEY (`id`)`
 `) ENGINE=MyISAM  DEFAULT CHARSET=utf8;`
 
+# Données (dimensions)
+
+Les tables **categories** et **streets** sont des tables de dimensions, qui doivent être pré-remplies. Elles peuvent l'être par l'écran d'administration sur le site. Néanmoins, encoder les valeurs à la main peut être long et fastidieux...
+
+## Catégories
+
+Voici les catégories qui peuvent être chargées dans la table **categories**.
+
+INSERT INTO categories (id, title_fr, description_fr, title_nl, description_nl, created, modified) VALUES
+(1, 'Multimedia & informatique', 'Télévisions, ordinateurs, lecteurs de musique, appareils photo, caméras, enregistreurs...', '', '', '2017-07-25 10:38:04', '2017-07-25 21:32:02'),
+(2, 'Electroménager', 'Appareils de cuisine, de nettoyage, de soins, téléphones...', '', '', '2017-07-25 21:08:26', '2017-07-25 21:26:27'),
+(3, 'Vêtements & accessoires', 'Manteau, pull, pantalon, couture, accessoires, ...', '', '', '2017-07-25 21:13:51', '2017-08-08 09:34:38'),
+(4, 'Jeux', 'Jeux de sociétés, consoles, jouets', '', '', '2017-07-25 21:14:51', '2017-07-25 21:14:51'),
+(5, 'Bricolage & construction', 'Outillage, sanitaires, éléments de construction, électricité, plomberie', '', '', '2017-07-25 21:17:44', '2017-07-25 21:17:55'),
+(6, 'Art & artisanat', 'Peintures, sculptures, gravures, photos, collections...', '', '', '2017-07-25 21:21:57', '2017-07-25 21:23:59'),
+(7, 'Sports & voyages', 'Accessoires de sports, vêtements, chaussures, valises, sacs à dos, camping...', '', '', '2017-07-25 21:25:08', '2017-08-08 09:40:27'),
+(8, 'Jardin', 'Accessoires, plantes, outillage, meubles', '', '', '2017-07-25 21:26:59', '2017-07-25 21:27:11'),
+(9, 'Meubles & décors', 'Meubles, tapis, lampes, décorations...', '', '', '2017-07-25 21:27:51', '2017-07-25 21:27:51'),
+(11, 'Loisirs', 'Livres, BDs, CDs, DVDs...', '', '', '2017-07-27 20:16:04', '2017-08-08 09:35:35'),
+(14, 'Etudes & bureau', 'Matériel scolaire, cahiers, classeurs, bics, lattes, ...', '', '', '2017-08-08 09:42:48', '2017-08-08 09:42:48');
