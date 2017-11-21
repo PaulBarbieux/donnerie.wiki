@@ -87,4 +87,11 @@ INSERT INTO categories (id, title_fr, description_fr, title_nl, description_nl, 
 
 ## Rues
 
-La table **streets** doit contenir les rues du quartier ou de la commune. On peut avoir une centaine à quelques centaines de rues : il est conseillé d'écrire un script pour les injecter dans la table.
+La table **streets** doit contenir les rues du quartier ou de la commune. On peut avoir quelques centaines de rues : il est conseillé d'écrire un script pour les injecter dans la table.
+
+Mais où trouver les rues de sa commune ?
+Je n'ai pas trouvé de solution valable pour toutes les communes de Belgique. Alors il faut chercher sur le web...
+
+Pour les communes de Bruxelles, ce site semble valable : [www.ebru.be](http://www.ebru.be)
+Voici les [rues pour Jette](http://www.ebru.be/Streets/streets1090/bruxelles-1090-toutes-les-rues.html).
+J'ai alors construit un script SQL au départ du code HTML de la page...
