@@ -6,19 +6,19 @@ Voici les scripts pour créer sa base de données.
 ## users
 
 `CREATE TABLE IF NOT EXISTS users (`
-  ``id` int(11) NOT NULL AUTO_INCREMENT,`
+  `id int(11) NOT NULL AUTO_INCREMENT,`
   `alias varchar(32) NOT NULL,`
   `username varchar(255) NOT NULL,`
-  ``password` varchar(255) NOT NULL,`
-  ``role` varchar(20) NOT NULL DEFAULT 'user',`
+  `password varchar(255) NOT NULL,`
+  `role varchar(20) NOT NULL DEFAULT 'user',`
   `street varchar(255) NOT NULL,`
-  ``language` varchar(5) NOT NULL DEFAULT 'fr',`
-  ``status` varchar(255) DEFAULT NULL,`
+  `language varchar(5) NOT NULL DEFAULT 'fr',`
+  `status varchar(255) DEFAULT NULL,`
   `created datetime DEFAULT NULL,`
   `modified datetime DEFAULT NULL,`
-  `PRIMARY KEY (`id`),`
+  `PRIMARY KEY (id),`
   `UNIQUE KEY alias (alias)`
-`) ENGINE=MyISAM  DEFAULT CHARSET=utf8 AUTO_INCREMENT=1 ;`
+`) ENGINE=MyISAM  DEFAULT CHARSET=utf8;`
 
 #items
 
