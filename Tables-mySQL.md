@@ -66,6 +66,24 @@ Tout ce qui est expliqué ici se fait dans l'écran d'administration de mySql (d
       PRIMARY KEY (`id`)
     ) ENGINE=MyISAM  DEFAULT CHARSET=utf8;
 
+## stats
+
+CREATE TABLE stats (
+  id int(11) NOT NULL,
+  user_id int(11) NOT NULL,
+  item_id int(11) NOT NULL,
+  contacts int(4) NOT NULL DEFAULT 0,
+  created datetime NOT NULL,
+  modified datetime NOT NULL
+) ENGINE=MyISAM DEFAULT CHARSET=utf8;
+
+ALTER TABLE stats
+  ADD PRIMARY KEY (id),
+  ADD UNIQUE KEY id (id),
+  ADD KEY user_key (user_id),
+  ADD KEY item_key (item_id),
+  MODIFY id int(11) NOT NULL AUTO_INCREMENT;
+
 # Données (dimensions)
 
 Les tables **categories** et **streets** sont des tables de dimensions, qui doivent être pré-remplies. Elles peuvent l'être par l'écran d'administration sur le site. Néanmoins, encoder les valeurs à la main peut être long et fastidieux...
