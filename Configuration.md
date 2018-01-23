@@ -1,4 +1,4 @@
-Deux fichiers PHP doivent être personnalisés...
+Quelques modifications doivent être apportées dans les fichiers de configuration...
 
 # /config/app.php
 
@@ -43,7 +43,7 @@ Donnez les informations de connections à la base de données. Vous ne devriez c
             'database' => 'nom de base de données',
             ...
 
-## /config/bootstrap.php
+# /config/bootstrap.php
 
 On trouve dans ce fichier quelques ajustements pour le site.
 
