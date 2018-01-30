@@ -1,18 +1,19 @@
 Le site est multilingue, configuré pour les deux langues courantes en Belgique : français et néerlandais.
-Les traductions se trouvent à plusieurs niveaux...
 
-Le site est fourni avec toutes les traductions. Néanmoins on peut décider de personnaliser ou enrichir les textes existant : voilà la raison d'être de cette documentation.
+Le site est fourni avec toutes les traductions. Néanmoins on peut décider de personnaliser ou enrichir les textes existants : voilà la raison d'être de cette documentation.
+
+Les traductions se trouvent à plusieurs niveaux...
 
 ## Messages et libellés ##
 
 ### Principes ###
 
-Les messages, libellés de formulaire d'encodage et quelques titres sont dans le code, écrit avec le format connu des programmeurs WordPress :
+Les messages, libellés de formulaire d'encodage et quelques titres sont dans le code, écrits avec le format connu des programmeurs WordPress :
 `__('Phrase pouvant être traduite avec une variable {0}', variable)`
 
 Ces chaînes de caractères doivent être compilés en fichiers .mo : ce n'est pas automatique, on doit le faire nous-même.
 
-Les fichiers qui nous intéressent se trouve dans **/src/Locale/**.
+Les fichiers qui nous intéressent se trouvent dans **/src/Locale/**.
 
 ### Création du default.pot ###
 
@@ -29,10 +30,10 @@ Il existe plusieurs manières de créer ce fichier, dont une avec Poedit : je n'
 ### Mise à jour des fichiers de traduction ###
 
 Quand le fichier maître (POT) est modifié, les fichiers de langues doivent être mis à jour. On le fait avec le freeware Poedit :
-1. Lancez PoEdit.
-2. Ouvrez default.po se trouvant dans le répertoire de la langue à corriger. Par exemple fr_FR/default.po.
+1. Lancez Poedit.
+2. Ouvrez default.po se trouvant dans le répertoire de la langue à corriger. Par exemple src/Locale/fr_FR/default.po.
 3. Mettre à jour le dictionnaire : Catalogue > Mettre à jour depuis un fichier POT. Choisissez le src/Locale/default.pot.
-4. Suite au point 3, vous pouvez avoir des lignes en brun : PoEdit suggère quelques traductions, à valider.
+4. Suite au point 3, vous pouvez avoir des lignes en brun : Poedit suggère quelques traductions, à valider.
 5. Du reste, il faut compléter la colonne droite « Traduction ».
 6. Enregistrez.
 
