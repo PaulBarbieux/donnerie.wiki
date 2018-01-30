@@ -41,4 +41,15 @@ Ou presque !
 
 ### Nettoyage du cache ###
 
-Le site met en cache les traductions, et il est parfois nécessaire de supprimer quelques fichiers pour qu'apparaissent nos nouvelles traductions dans les pages. Supprimez dans **/tmp/cache/persistent/** les fichiers de nom myapp_cake_core_translations_default_...
+Le site met en cache les traductions, et il est parfois nécessaire de supprimer quelques fichiers pour qu'apparaissent nos nouvelles traductions dans les pages. 
+Supprimez dans **/tmp/cache/persistent/** les fichiers de nom myapp_cake_core_translations_default_...
+
+## Textes d'information ##
+
+Les grands textes, comme les FAQ, sont codés dans les pages. Le changement de langue se fait par un simple test sur le code langue : on trouve donc les deux versions linguistiques d'un texte dans la même page.
+
+Ces pages se trouvent dans **/src/Template/Pages/** : les fichiers ont un suffixe ".ctp", mais il s'agit de fichiers PHP.
+
+## Catégories et rues ##
+
+Les catégories et les rues sont en base de données : on modifie ces textes dans les écrans d'administration intégrés au site.
