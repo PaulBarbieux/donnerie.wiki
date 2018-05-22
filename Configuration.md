@@ -51,7 +51,9 @@ Dans les 200 premières lignes on trouve des paramètres CakePHP, bien document�
 
 Ensuite viennent des fonctions susceptibles d’être appelées à tous les niveaux du site.
 Viennent enfin quelques constantes PHP qui nous intéressent :
-* SITE_NAME : donnez le nom générique du site. Le nom bilingue n’est pas encore géré.
+* SITE_NAME_FR : nom générique du site en français.
+* SITE_NAME_NL : nom générique du site en néerlandais.
+* HOME_INFINITE_SCROLL : à vrai si la pagination doit être remplacé par un _infinite scroll_.
 * EMAIL_ADMIN : l’email de l’administrateur qui recevra toutes les notifications. Sera obsolète quand les emails seront cherchés dans la table des users.
 * HOME_LIMIT_ITEMS : nombre d’annonce sur la page d’accueil. Joue sur la pagination. Il est intéressant de diminuer ce chiffre si peu d’annonces sont publiées par jour, et de l’augmenter dans le cas contraire (afin d’éviter que des annonces récentes se trouvent trop vite en deuxième page).
 * HOME_TRUNCATE_TEXT : nombre de lettres au-delà duquel le texte d’annonce est tronqué. En augmentant cette limite, les hauteurs d’annonces vont fortement varier, dû aux longueurs des textes très variables.
