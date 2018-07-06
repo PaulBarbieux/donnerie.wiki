@@ -84,6 +84,32 @@ Tout ce qui est expliqué ici se fait dans l'écran d'administration de mySql (d
       ADD KEY item_key (item_id),
       MODIFY id int(11) NOT NULL AUTO_INCREMENT;
 
+Les tables suivantes sont en prévision de programmations fututures :
+
+## banishes
+
+    CREATE TABLE banishes (
+      id int(11) NOT NULL AUTO_INCREMENT,
+      username varchar(255) NOT NULL,
+      reason varchar(255) NOT NULL,
+      created datetime NOT NULL,
+      modified datetime NOT NULL,
+      PRIMARY KEY (id),
+      UNIQUE KEY username (username)
+    ) ENGINE=MyISAM DEFAULT CHARSET=utf8
+
+## parameters
+
+    CREATE TABLE parameters (
+      id int(11) NOT NULL AUTO_INCREMENT,
+      name varchar(32) NOT NULL,
+      value varchar(512) NOT NULL,
+      created datetime NOT NULL,
+      modified datetime NOT NULL,
+      PRIMARY KEY (id),
+      UNIQUE KEY name (name)
+    ) ENGINE=MyISAM DEFAULT CHARSET=utf8
+
 # Données (dimensions)
 
 Les tables **categories** et **streets** sont des tables de dimensions, qui doivent être pré-remplies. Elles peuvent l'être par l'écran d'administration sur le site. Néanmoins, encoder les valeurs à la main peut être long et fastidieux...
