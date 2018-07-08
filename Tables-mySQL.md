@@ -96,7 +96,7 @@ Les tables suivantes sont en prévision de programmations fututures :
       modified datetime NOT NULL,
       PRIMARY KEY (id),
       UNIQUE KEY username (username)
-    ) ENGINE=MyISAM DEFAULT CHARSET=utf8
+    ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
 ## parameters
 
@@ -108,7 +108,7 @@ Les tables suivantes sont en prévision de programmations fututures :
       modified datetime NOT NULL,
       PRIMARY KEY (id),
       UNIQUE KEY name (name)
-    ) ENGINE=MyISAM DEFAULT CHARSET=utf8
+    ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
 # Données (dimensions)
 
