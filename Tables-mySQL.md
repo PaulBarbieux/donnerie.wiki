@@ -150,4 +150,4 @@ Comme seul un adminsitrateur... peut élire d'autres administrateurs, il faut é
 1. créer un compte comme n'importe quel utilisateur du site (et suivre la procédure avec l'email envoyé, le lien de confirmation...);
 2. dans l'interface d'administration des tables (PHPmyAdmin), dans la tables **users**, mettre "admin" dans la zone **role**.
 
-On pourrait insérer manuellement cet premier administrateur, mais attention : le mot de passe doit être encrypté.
+On pourrait insérer manuellement ce premier administrateur, mais attention : le mot de passe doit être encrypté.
