@@ -146,6 +146,8 @@ J'ai alors construit un script SQL au départ du code HTML de la page...
 
 Des écrans d'administration sont disponibles aux utilisateurs élus en administrateur.
 
-Comme seul un adminsitrateur... peut élire d'autres administrateurs, il est conseillé de créer un premier utilisateur dans la table **users**, ayant comme rôle la valeur "admin".
+Comme seul un adminsitrateur... peut élire d'autres administrateurs, il faut élire ce premier administrateur comme suit : 
+1. créer un compte comme n'importe quel utilisateur du site (et suivre la procédure avec l'email envoyé, le lien de confirmation...);
+2. dans l'interface d'administration des tables (PHPmyAdmin), dans la tables **users**, mettre "admin" dans la zone **role**.
 
-Créer cet enregistrement en mySql est le plus rapide...
+On pourrait insérer manuellement cet premier administrateur, mais attention : le mot de passe doit être encrypté.
