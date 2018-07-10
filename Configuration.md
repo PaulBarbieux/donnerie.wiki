@@ -57,3 +57,19 @@ Viennent enfin quelques constantes PHP qui nous intéressent :
 * EMAIL_ADMIN : l’email de l’administrateur qui recevra toutes les notifications. Sera obsolète quand les emails seront cherchés dans la table des users.
 * HOME_LIMIT_ITEMS : nombre d’annonce sur la page d’accueil. Joue sur la pagination. Il est intéressant de diminuer ce chiffre si peu d’annonces sont publiées par jour, et de l’augmenter dans le cas contraire (afin d’éviter que des annonces récentes se trouvent trop vite en deuxième page).
 * HOME_TRUNCATE_TEXT : nombre de lettres au-delà duquel le texte d’annonce est tronqué. En augmentant cette limite, les hauteurs d’annonces vont fortement varier, dû aux longueurs des textes très variables.
+
+# https
+
+Si le site doit fonctionner en https (ce qui est toujours le cas, mais ce n'est pas obligé), les URL doivent être redirigées vers le https, en modifier le .htaccess se trouvant dans le web root (/webroot/ ou /www/).
+Comme ceci : 
+
+    <IfModule mod_rewrite.c>
+        RewriteEngine On
+
+	    #Rewrite everything to https
+        RewriteCond %{HTTPS} !=on
+        RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+        RewriteCond %{REQUEST_FILENAME} !-f
+        RewriteRule ^ index.php [L]
+    </IfModule>
