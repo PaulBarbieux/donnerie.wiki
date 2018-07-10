@@ -23,7 +23,7 @@ Définissez le profil d’envoi. Par exemple, voici celui du site de test :
         'default' => [
             'transport' => 'default',
 			'from' => 'donnerie@paperjam.be',
-			'sender' => 'donerie@paperjam.be',
+			'sender' => 'donnerie@paperjam.be',
 			'replyTo' => 'donnerie@paperjam.be',
             'charset' => 'utf-8',
             'headerCharset' => 'utf-8',
