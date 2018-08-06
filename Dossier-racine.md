@@ -11,7 +11,7 @@ CakePHP détectera automatiquement son niveau d'_enfouissement_. Toutefois, conc
 
 Pour dire à CakePHP d'utiliser "www" à la place de "webroot", il faut agir dans deux fichiers :
 
-## /config/path.php ##
+## /config/paths.php ##
 
 Changer la valeur de la constante WEB_ROOT :
 
