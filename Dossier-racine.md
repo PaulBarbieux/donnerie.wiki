@@ -13,7 +13,7 @@ Pour dire à CakePHP d'utiliser "www" à la place de "webroot", il faut agir dan
 
 ## /config/paths.php ##
 
-Changer la valeur de la constante WEB_ROOT :
+Changer la valeur de la constante WWW_ROOT :
 
 `define('WWW_ROOT', ROOT . DS . 'www' . DS);`
 
