@@ -87,6 +87,12 @@ Changer l'index webroot :
             ...
             'webroot' => 'www',
 
+## /index.php ##
+
+Cette page est appelée quand le dossier _webroot_ n'est pas la racine. Il faut modifier le require :
+
+`require 'www' . DIRECTORY_SEPARATOR . 'index.php';`
+
 # https
 
 Si le site doit fonctionner en https (ce qui est toujours le cas, mais ce n'est pas obligé), les URL doivent être redirigées vers le https, en modifier le .htaccess se trouvant dans le web root (/webroot/ ou /www/).
