@@ -52,4 +52,6 @@ Vous pouvez les remplacer par vos propres images, en suivant ces conseils :
 Le pied de page présente les soutiens au site. On y troue au moins le logo de la commune, et on peut en place d'autres.
 
 Il faut alors modifier le code de \src\Template\Element\**footer.cpt**.
-Cette modification est assez technique et doit être faite par une personne familiarisées avec le code HTML. Le code 
+Cette modification est assez technique et doit être faite par une personne familiarisées avec le code HTML. Il faut s'inspirer du "sponsor" s'y trouvant déjà pour créer les autres.
+
+Attention si vous en mettez beaucoup : sur un petit écran, les logos se mettront l'un en-dessous de l'autre, et le pied de page pourrait alors déborder sur les annonces. Des ajustements seraient alors nécessaires dans les styles : un travail de spécialiste...
