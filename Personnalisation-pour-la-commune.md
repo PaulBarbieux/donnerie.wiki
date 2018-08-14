@@ -1,4 +1,4 @@
-Voici les adaptations à faire pour personnaliser le site par rapport à la commune concernée. Cette partie est moins technique que la Configuration, et peut être faite, avec prudence toutefois, par des personnes moins versées dans les connaissances web.
+Voici les adaptations à faire pour personnaliser le site par rapport à la commune concernée. Cette partie est moins technique que la Configuration, et peut être faite, avec prudence toutefois, par des personnes sans connaissance informatique.
 
 # Référence à la commune dans les textes
 
@@ -31,7 +31,7 @@ Ce fichier devrait être traité par une personne connaissant les styles HTML.
 
 # Image de fond
 
-L'image de fond précisé dans le fichier des styles branding.css.
+L'image de fond est précisé dans le fichier des styles **branding.css**.
 Il existe plusieurs images de fond dans /www/img/ (ou /webroot/img/) : ce sont les images de nom bg-...png.
 
 Vous avez la liberté de créer votre propre image de fond, de la placer dans ce dossier d'images et de la référencer via le fichier des styles.
@@ -46,3 +46,10 @@ Vous pouvez les remplacer par vos propres images, en suivant ces conseils :
 1. Ce sont les images qui reviendront le plus souvent : éviter des images fortes en couleur, car on ne verrait que elles !
 2. Les images en longueur (format paysage) se prêtent mieux au design du site que les images verticales (format portrait).
 3. Une taille de 400px x 300px est idéale.
+
+# Sponsors (pied de page)
+
+Le pied de page présente les soutiens au site. On y troue au moins le logo de la commune, et on peut en place d'autres.
+
+Il faut alors modifier le code de \src\Template\Element\**footer.cpt**.
+Cette modification est assez technique et doit être faite par une personne familiarisées avec le code HTML. Le code 
