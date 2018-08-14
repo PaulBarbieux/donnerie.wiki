@@ -22,3 +22,15 @@ Ce logo devrait respecter les caractéristiques suivantes :
 * Un logo en largeur plutôt qu'en hauteur.
 * Maximum 50px de haut.
 * Fond transparent.
+
+# Couleurs et sets de caractères (css)
+
+Les couleurs, le type de caractères, leurs tailles, etc, font l'objet d'un fichier des styles : /www/css/**branding.css** (ou /webroot/css/)
+
+Ce fichier devrait être traité par une personne connaissant les styles HTML.
+
+# Image de fond
+
+L'image de fond précisé dans le fichier des styles branding.css.
+Il existe plusieurs images de fond dans /www/img/ (ou /webroot/img/) : ce sont les images de nom bg-...png.
+Vous avez la liberté de créer vo propre image de fond, de la placer dans ce dossier d'images et de la référencer via le fichier des styles.
