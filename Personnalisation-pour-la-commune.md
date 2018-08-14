@@ -33,4 +33,16 @@ Ce fichier devrait être traité par une personne connaissant les styles HTML.
 
 L'image de fond précisé dans le fichier des styles branding.css.
 Il existe plusieurs images de fond dans /www/img/ (ou /webroot/img/) : ce sont les images de nom bg-...png.
-Vous avez la liberté de créer vo propre image de fond, de la placer dans ce dossier d'images et de la référencer via le fichier des styles.
+
+Vous avez la liberté de créer votre propre image de fond, de la placer dans ce dossier d'images et de la référencer via le fichier des styles.
+
+# Images de substitution
+
+Deux images sont utilisées par défaut pour les annonces sans images. Elles se trouvent aussi dans le dossier /img/ :
+* item-d-no-image.jpg (annonce Je donne)
+* item-r-no-image.jpg (annonce Je cherche)
+
+Vous pouvez les remplacer par vos propres images, en suivant ces conseils :
+1. Ce sont les images qui reviendront le plus souvent : éviter des images fortes en couleur, car on ne verrait que elles !
+2. Les images en longueur (format paysage) se prêtent mieux au design du site que les images verticales (format portrait).
+3. Une taille de 400px x 300px est idéale.
