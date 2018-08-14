@@ -11,3 +11,14 @@ Il s'agit de la page de connexion. Le nom de la commune est donnée dans les der
 ## \src\Template\Pages\intro.cpt
 
 Il s'agit de la page expliquant le principe de la donnerie (Info > Introduction). On y trouve le nom de la commune, à modifier dans les deux langues. Toutes les phrases peuvent être modifiées, bien entendu.
+
+# Logo
+
+Le logo apparaissant à gauche dans l'entête porte toujours le même nom. Ce sont deux fichiers PNG se trouvant dans /www/img/ (ou /webroot/img/, suivant l'installation du site) :
+* donnerie-logo-fr.png
+* donnerie-logo-nl.png
+
+Ce logo devrait respecter les caractéristiques suivantes :
+* Un logo en largeur plutôt qu'en hauteur.
+* Maximum 50px de haut.
+* Fond transparent.
