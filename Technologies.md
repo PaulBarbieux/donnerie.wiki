@@ -6,4 +6,4 @@ Le site fonctionne sur base des technologies suivantes :
 * Base de données MySQL ;
 * Set de symboles [Font Awesome](http://fontawesome.io).
 
-À cause de CakePHP, le serveur doit avoir le PHP 5.6.0 minimum.
+Pour CakePHP, le serveur doit avoir le PHP 5.6.0 minimum.
