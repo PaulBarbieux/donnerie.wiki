@@ -38,7 +38,7 @@ Donnez les informations de connections à la base de données. Vous ne devriez c
     'Datasources' => [
         'default' => [
             ...
-            'host'     => 'ladonnjerie.mysql.db',
+            'host'     => 'adresse host',
             'username' => 'nom d’utilsateur',
             'password' => 'mot de passe',
             'database' => 'nom de base de données',
