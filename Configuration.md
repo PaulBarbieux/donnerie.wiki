@@ -98,13 +98,7 @@ Cette page est appelée quand le dossier _webroot_ n'est pas la racine. Il faut 
 Si le site doit fonctionner en https (ce qui est toujours le cas, mais ce n'est pas obligé), les URL doivent être redirigées vers le https, en modifier le .htaccess se trouvant dans le web root (/webroot/ ou /www/).
 Comme ceci : 
 
-    <IfModule mod_rewrite.c>
-        RewriteEngine On
-
-	    #Rewrite everything to https
-        RewriteCond %{HTTPS} !=on
-        RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-
-        RewriteCond %{REQUEST_FILENAME} !-f
-        RewriteRule ^ index.php [L]
-    </IfModule>
+#Rewrite everything to https
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
