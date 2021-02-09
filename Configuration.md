@@ -33,11 +33,12 @@ Définissez le profil d’envoi. Par exemple, voici celui du site de test :
 
 ## Source de données
 
-Donnez les informations de connections à la base de données. Vous ne devriez changer que les username, password et database :
+Donnez les informations de connections à la base de données. Vous ne devriez changer que les host, username, password et database :
 
     'Datasources' => [
         'default' => [
             ...
+            'host'     => 'ladonnjerie.mysql.db',
             'username' => 'nom d’utilsateur',
             'password' => 'mot de passe',
             'database' => 'nom de base de données',
