@@ -17,3 +17,12 @@ Pour que cela fonctionne, le site doit rester local : traverserez-vous la Belgiq
 Mais irez-vous quelques rues plus loin pour ce livre ? Certainement !
 
 Voilà pourquoi cette donnerie virtuelle introduit une dimension locale : elle limite son utilisation aux habitants et travailleurs d'une commune ou d'un quartier.
+
+# CakePHP
+
+Le site fonctionne sur base du framework [CakePHP](https://cakephp.org/), dans sa **version 3.4.7**.
+
+Afin d'alléger le code de ce repository, le dossier /vendor/ n'est pas repris : il contient le code nécessaire à CakePHP.
+Il est donc nécessaire d'installer CakePHP avant d'y remplacer le contenu par le code de ce repository.
+
+Voyez les instructions en page d'accueil de ce projet ou sur le site de CakePHP.
