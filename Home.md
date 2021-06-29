@@ -25,4 +25,4 @@ Le site fonctionne sur base du framework [CakePHP](https://cakephp.org/), dans s
 Afin d'alléger le code de ce repository, le dossier /vendor/ n'est pas repris : il contient le code nécessaire à CakePHP.
 Il est donc nécessaire d'installer CakePHP avant d'y remplacer le contenu par le code de ce repository.
 
-Voyez les instructions en page d'accueil de ce projet ou sur le site de CakePHP.
+Voyez les instructions en page d'accueil (README.md) de ce projet ou sur le site de CakePHP.
