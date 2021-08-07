@@ -20,7 +20,7 @@ Voilà pourquoi cette donnerie virtuelle introduit une dimension locale : elle l
 
 # CakePHP
 
-Le site fonctionne sur base du framework [CakePHP](https://cakephp.org/), dans sa **version 3.4.7**.
+Le site fonctionne sur base du framework [CakePHP](https://cakephp.org/), dans sa **version 3.9**.
 
 Afin d'alléger le code de ce repository, le dossier /vendor/ n'est pas repris : il contient le code nécessaire à CakePHP.
 Il est donc nécessaire d'installer CakePHP avant d'y remplacer le contenu par le code de ce repository.
