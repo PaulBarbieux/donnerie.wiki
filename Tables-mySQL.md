@@ -35,6 +35,7 @@ Tout ce qui est expliqué ici se fait dans l'écran d'administration de mySql (d
       image_2_url varchar(255) DEFAULT NULL,
       image_3_url varchar(255) DEFAULT NULL,
       user_id int(11) NOT NULL,
+      status int(2) NOT NULL DEFAULT 0,
       created datetime NOT NULL,
       modified datetime NOT NULL,
       PRIMARY KEY (`id`),
